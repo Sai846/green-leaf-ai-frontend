@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_color">#121212</color>
+    <color name="surface_color">#1E1E1E</color>
+    
+    <color name="text_main_title">#81C784</color>
+    <color name="text_card_title">#81C784</color>
+    
+    <color name="text_subtitle">#AAAAAA</color>
+    <color name="input_border">#388E3C</color>
+    <color name="input_text">#E0E0E0</color>
+    <color name="input_hint">#777777</color>
+    
+    <color name="icon_color">#4CAF50</color>
+    <color name="btn_bg">#388E3C</color>
+    <color name="btn_text">#FFFFFF</color>
+    <color name="link_text">#81C784</color>
+
+    <color name="light_green_bg">#1B3E25</color>
+</resources>

@@ -1,0 +1,25 @@
+<resources>
+    <string name="faq_q1">How does AI detect plant diseases?</string>
+    <string name="faq_a1">Our AI analyzes images of your plants using advanced machine learning models trained on thousands of healthy and diseased plant images to accurately identify issues.</string>
+
+    <string name="faq_q2">How accurate is the prediction?</string>
+    <string name="faq_a2">The prediction accuracy is typically above 90% for common diseases, depending on the clarity and lighting of the uploaded photo.</string>
+
+    <string name="faq_q3">Can I scan indoor plants?</string>
+    <string name="faq_a3">Yes! The app supports both indoor and outdoor plant species and their common ailments.</string>
+
+    <string name="faq_q4">Is my data secure?</string>
+    <string name="faq_a4">Absolutely. Your images and plant data are securely stored and only used to provide you with diagnosis history and care recommendations.</string>
+
+    <string name="faq_q5">Can I use the app offline?</string>
+    <string name="faq_a5">Currently, the AI diagnosis requires an internet connection to process images on our servers.</string>
+
+    <string name="faq_q6">What types of plants are supported?</string>
+    <string name="faq_a6">We support a wide variety of houseplants, crops, and garden plants. We are constantly expanding our database!</string>
+
+    <string name="faq_q7">How do I get the best scan results?</string>
+    <string name="faq_a7">Ensure the affected leaf is well-lit, in focus, and takes up most of the frame without a distracting background.</string>
+
+    <string name="faq_q8">Are the treatments recommended safe?</string>
+    <string name="faq_a8">Yes, we provide standard horticultural advice, including organic and chemical treatment options where applicable. Always read product labels before applying treatments.</string>
+</resources>
